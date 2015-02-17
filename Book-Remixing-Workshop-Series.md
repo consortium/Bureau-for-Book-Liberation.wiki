@@ -1,3 +1,7 @@
+The first event take place 21 Feb 2015, 17:00-19:00 at `A Public Library`, Berlin. Sign up here [http://www.apubliclibrary.org/event/book-remixing-with-the-bureau-for-book-liberation/](http://www.apubliclibrary.org/event/book-remixing-with-the-bureau-for-book-liberation/)
+
+***
+
 Book Remixing is a workshop for designing and making new types of hybrid books. The hybrid book, or unbound book, is an experiment to investigate what happens once the book is free of its current form of a printed book and usable in multiple, malleable digital forms.
 
 The hybrid book will be pieced together using analog as well as open source technologies to create new publication types for public libraries in general. The `#bbl` uses the readers 'book playlist' as a starting point, assembling book passages from the playlist into new new hybrid publications and adding a book sharing data layer onto the public library. Secondly we use 'ways of reading' to inform how we will design this new hybrid book, your familiar habits from using paper books–drawing maps on the book, notes, stickies, lists, index cards, web notes etc
