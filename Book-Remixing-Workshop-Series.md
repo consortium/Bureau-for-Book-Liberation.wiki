@@ -2,7 +2,7 @@ Book Remixing is a workshop for designing and making new types of hybrid books. 
 
 The hybrid book will be pieced together using analog as well as open source technologies to create new publication types for public libraries in general. The #bbl uses the readers 'book playlist' as a starting point, assembling book passages from the playlist into new new hybrid publications and adding a book sharing data layer onto the public library. Secondly we use 'ways of reading' to inform how we will design this new hybrid book, your familiar habits from using paper books–drawing maps on the book, notes, stickies, lists, index cards, web notes etc
 
-#bbl will invite you to paper-prototype, as well as test out our digital workflows; book-stacks (yes piles of books), Xeroxing, wish-lists, mapping, reading, discussion, photo sharing, and producing of remixed publications in multiple manifestations.
+`#bbl` will invite you to paper-prototype, as well as test out our digital workflows; book-stacks (yes piles of books), Xeroxing, wish-lists, mapping, reading, discussion, photo sharing, and producing of remixed publications in multiple manifestations.
 
 Bring your 'book playlist', as a box of books or a list of links, and some of your favourite 'ways of reading' along to the workshop.
 
