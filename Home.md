@@ -1,11 +1,11 @@
-# About the Bureau for Book Liberation
+# About
 The Bureau for Book Liberation (#bbl) looks to free publications from the confines of the bound paper codex and monopolies of distribution. It seeks to establish new forms of reading and accessing information while envisioning alternatives to restrictive corporate copyright.
 
 ## The #bbl serves two functions for a reusable framework: 
 * First, the experimentation with the design of the book in an imagined post/anti-copyright age and,
 * second, a technical open source framework for a fully digital and networked book.
 
-## Book Remixing: a workshop series from the Bureau for Book Liberation
+## Book Remixing: a workshop series
 
 The workshop is related to the Hybrid Publishing Consortium's research into open source software infrastructures for publishing.
 * Firstly 'Designing the Book of the Future', a reading experiences where transmedia references are immediately made available in a document—inline, in full, or with full media playback and with a full provenance. 
