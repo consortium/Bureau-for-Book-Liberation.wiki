@@ -26,7 +26,7 @@ The workshop series will lead to the launch of a metashelf of book remixes.
 * We would map the publications used in projects back onto the Berlin city public library open bibliographic data, creating a public data layer on top of the existing library system.
 
 ### An Earlier Iteration
-Here are some pics of the idea being developed in the Invisible Cities hack at the end of Jan 2015, this was based on using physical books to make the play list and there being a building exterior public display screen/projection. The process builds an open data layer onto of the cities public library system, we would use the public bibliographic data of the library system to associate these two data sets. The Invisible Cities hack was a collaboration with Elli Kurush, an art collective from Leipzig [http://ellikurush.com/](http://ellikurush.com/)
+Here are some pics of the idea being developed in the Invisible Cities hack at the end of Jan 2015, this was based on using physical books to make the play list and there being a building exterior public display screen/projection. The process builds an open data layer onto of the cities public library system, we would use the public bibliographic data of the library system to associate these two data sets. The Invisible Cities hack was a collaboration with Elli Kuruş, an art collective from Leipzig [http://ellikurush.com/](http://ellikurush.com/)
 
 ### Prototype Pics
 [https://owncloud.consortium.io/public.php?service=files&t=20a161c1b10443084a75eef46e2cee85](https://owncloud.consortium.io/public.php?service=files&t=20a161c1b10443084a75eef46e2cee85)
